@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elite Welding — Fabricación y soldadura en Florida</title>
+  <meta name="description" content="Elite Welding: fabricación metálica, soldadura TIG/MIG, restauración y proyectos comerciales en Florida. Contacto rápido por teléfono o email." />
+  <meta property="og:title" content="Elite Welding — Fabricación y soldadura en Florida" />
+  <meta property="og:description" content="Soldadura y fabricación a medida. Proyectos comerciales y automotrices. Hablemos de tu idea." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <!-- Favicon (opcional): reemplaza '/favicon.ico' por tu archivo real -->
+  <!-- <link rel="icon" href="/favicon.ico" /> -->
+
+  <style>
+    :root{
+      --bg: #0b1020;          /* fondo principal oscuro */
+      --panel: #0f172a;       /* paneles/cards */
+      --text: #e5e7eb;        /* texto claro */
+      --muted: #94a3b8;       /* texto secundario */
+      --brand: #0ea5e9;       /* acento */
+      --brand-2: #22d3ee;     /* acento secundario */
+      --ok: #10b981;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --container: 1120px;
+    }
+
+    html, body { height: 100%;}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background:
+        radial-gradient(1200px 800px at 120% -10%, rgba(34,211,238,0.12), transparent 60%),
+        radial-gradient(900px 600px at -10% 10%, rgba(14,165,233,0.18), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container{ width: min(100% - 2rem, var(--container)); margin: 0 auto; }
+
+    header{
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(8px);
+      background: linear-gradient(to bottom, rgba(15,23,42,.9), rgba(15,23,42,.6));
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .nav{ display: flex; align-items: center; justify-content: space-between; padding: .9rem 0; }
+    .brand{ display:flex; align-items:center; gap:.7rem; font-weight:800; letter-spacing:.3px; }
+    .brand .logo{ width:34px; height:34px; border-radius:10px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); display:grid; place-items:center; box-shadow: var(--shadow);} 
+    .brand .logo svg{ width:20px; height:20px; fill:#081018; }
+    nav a{ color: var(--text); text-decoration: none; margin-left: 1rem; font-weight: 600; opacity:.9; }
+    nav a:hover{ color: white; opacity:1; }
+
+    .hero{ padding: 6rem 0 3.5rem; text-align: center; }
+    .hero h1{ font-size: clamp(2rem, 5vw, 3rem); line-height:1.1; margin: 0 0 1rem; }
+    .hero p{ color: var(--muted); margin: 0 auto 2rem; max-width: 60ch; }
+
+    .cta{ display:flex; gap: .8rem; justify-content:center; flex-wrap: wrap; }
+    .btn{ display:inline-block; padding:.9rem 1.05rem; border-radius: 999px; text-decoration:none; font-weight:700; border:1px solid rgba(255,255,255,.12); }
+    .btn.primary{ background: linear-gradient(135deg, var(--brand), var(--brand-2)); color:#081018; border:none; }
+    .btn.ghost{ color: var(--text); }
+
+    section{ padding: 3rem 0; }
+
+    .card{ background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+      border: 1px solid rgba(255,255,255,.07);
+      border-radius: var(--radius); padding: 1.25rem; box-shadow: var(--shadow); }
+
+    .grid{ display:grid; gap: 1rem; }
+    @media (min-width: 720px){ .grid.cols-3{ grid-template-columns: repeat(3, 1fr);} }
+
+    .services li{ margin: .25rem 0; }
+    .badge{ display:inline-flex; align-items:center; gap:.4rem; font-size:.9rem; background: rgba(16,185,129,.12); color:#a7f3d0; padding:.35rem .6rem; border-radius:999px; border: 1px solid rgba(16,185,129,.35); }
+
+    .contact{ display:grid; gap:1rem; }
+    @media (min-width: 900px){ .contact{ grid-template-columns: 1.2fr .8fr; align-items: start; } }
+
+    .list{ list-style: none; padding:0; margin:0; }
+    .list li{ padding:.5rem 0; border-bottom: 1px dashed rgba(255,255,255,.1); }
+
+    footer{ padding: 3rem 0 4rem; color: var(--muted); font-size:.95rem; }
+    footer a{ color: var(--text); opacity:.8; }
+
+    /* Accesibilidad */
+    .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+
+    /* Pequeño detalle animado */
+    .sparkle{ position:absolute; inset: -40px auto auto -40px; width:80px; height:80px; border-radius:999px; background: radial-gradient(circle at 30% 30%, rgba(255,255,255,.35), transparent 60%); filter: blur(10px); animation: float 6s ease-in-out infinite; opacity:.6; }
+    @keyframes float { 50%{ transform: translateY(10px) translateX(8px) scale(1.03);} }
+
+    /* Enlaces claros para teléfonos y correos */
+    a[href^="tel:"], a[href^="mailto:"]{ word-break: break-word; }
+  </style>
+</head>
+<body>
+  <header aria-label="Barra superior">
+    <div class="container nav">
+      <div class="brand" aria-label="Marca">
+        <div class="logo" aria-hidden="true">
+          <!-- Ícono simple de soldadura -->
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3 6 4-12 3 6h4"/></svg>
+        </div>
+        <span>Elite Welding</span>
+      </div>
+      <nav aria-label="Navegación principal">
+        <a href="#quienes">Quiénes somos</a>
+        <a href="#servicios">Qué hacemos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div style="position:relative; display:inline-block;">
+          <span class="sparkle" aria-hidden="true"></span>
+        </div>
+        <h1>Fabricación y soldadura <span style="background:linear-gradient(135deg,var(--brand),var(--brand-2)); -webkit-background-clip:text; background-clip:text; color:transparent;">a tu medida</span></h1>
+        <p>
+          <!-- REEMPLAZA este texto por tu presentación breve -->
+          En <strong>Elite Welding</strong> diseñamos y fabricamos soluciones en metal para proyectos comerciales y automotrices. 
+          Nos especializamos en soldadura TIG/MIG, restauración de piezas en acero, y fabricación a medida con enfoque en calidad y funcionalidad.
+        </p>
+        <div class="cta" role="group" aria-label="Acciones principales">
+          <!-- REEMPLAZA CON TU NÚMERO REAL (incluye código de país) -->
+          <a class="btn primary" href="tel:+1XXXXXXXXXX">Llámanos</a>
+          <!-- REEMPLAZA CON TU CORREO REAL -->
+          <a class="btn ghost" href="mailto:info@elitewelding.com?subject=Consulta">Escríbenos</a>
+          <a class="btn ghost" href="#contacto">Ver datos de contacto</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="quienes">
+      <div class="container grid">
+        <div class="card">
+          <h2>Quiénes somos</h2>
+          <p>
+            <!-- REEMPLAZA/AMPLÍA -->
+            Somos un taller de fabricación metálica con base en Florida. Empezamos como servicio móvil y hoy contamos con un espacio equipado para atender proyectos exigentes. 
+            Nos enfocamos en soluciones a medida y en proyectos comerciales específicos.
+          </p>
+          <p class="badge" aria-label="Ventaja">✔ Orientados a proyectos comerciales</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="container">
+        <h2>Qué hacemos</h2>
+        <div class="grid cols-3" aria-label="Listado de servicios">
+          <div class="card">
+            <h3>Fabricación a medida</h3>
+            <ul class="services">
+              <li>Soldadura TIG/MIG en acero e inoxidable</li>
+              <li>Estructuras y soportes para comercios</li>
+              <li>Piezas personalizadas y prototipos</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Automotriz</h3>
+            <ul class="services">
+              <li>Restauración en acero de clásicos</li>
+              <li>Sistemas de escape inox a medida</li>
+              <li>Accesorios y brackets especiales</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Proyectos especiales</h3>
+            <ul class="services">
+              <li>Tráileres funcionales y de transporte</li>
+              <li>Soluciones para estaciones de trabajo móviles</li>
+              <li>Cortes y preparación (CNC/Plasma)*</li>
+            </ul>
+            <small style="color:var(--muted)">*Opcional según proyecto</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="container contact">
+        <div class="card">
+          <h2>Contacto</h2>
+          <ul class="list" aria-label="Datos de contacto">
+            <li><strong>Teléfono:</strong> <a href="tel:+1XXXXXXXXXX">+1 (XXX) XXX-XXXX</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@elitewelding.com">info@elitewelding.com</a></li>
+            <li><strong>Ubicación:</strong> Florida, EE. UU. <!-- REEMPLAZA con tu ciudad --> </li>
+            <li><strong>Horario:</strong> Lun–Vie 8:00–17:00 <!-- REEMPLAZA si aplica --></li>
+          </ul>
+          <div class="cta" style="justify-content:flex-start; margin-top: .8rem;">
+            <a class="btn primary" href="tel:+1XXXXXXXXXX">Llamar</a>
+            <a class="btn ghost" href="mailto:info@elitewelding.com?subject=Solicitud de cotización">Enviar Email</a>
+            <!-- REEMPLAZA EL ENLACE DE MAPS POR EL DE TU TALLER -->
+            <a class="btn ghost" href="https://maps.google.com/?q=Florida" target="_blank" rel="noopener">Ver en Google Maps</a>
+          </div>
+        </div>
+        <div class="card" aria-label="Notas rápidas">
+          <h3>Cómo trabajamos</h3>
+          <ul class="list">
+            <li>Revisamos tu idea y definimos materiales, medidas y acabado.</li>
+            <li>Presupuesto claro y tiempos realistas.</li>
+            <li>Entrega puntual y soporte post‑venta.</li>
+          </ul>
+          <p style="color:var(--muted); margin-top:.8rem">¿Necesitas algo específico? Cuéntanos tu proyecto.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Elite Welding. Todos los derechos reservados.</p>
+      <p style="margin-top:.3rem">Sitio sencillo sin cookies. Privacidad básica.</p>
+    </div>
+  </footer>
+
+  <!-- Datos estructurados (SEO). REEMPLAZA los valores de teléfono/email/url cuando tengas dominio -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Elite Welding",
+    "description": "Fabricación metálica y soldadura TIG/MIG. Proyectos comerciales y automotrices en Florida.",
+    "areaServed": "Florida, US",
+    "telephone": "+1XXXXXXXXXX",
+    "email": "info@elitewelding.com",
+    "url": "https://tudominio.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "FL",
+      "addressCountry": "US"
+    }
+  }
+  </script>
+
+  <script>
+    // Año actual en el footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
